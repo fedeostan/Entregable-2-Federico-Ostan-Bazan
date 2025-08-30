@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulador de Carrito | Entregable 2 - Ostan Bazan</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1>Simulador de Carrito</h1>
+        <p class="subtitle">HTML + CSS + JavaScript (DOM, Eventos, Storage)</p>
+      </div>
+    </header>
+
+    <main class="container layout">
+      <section class="content">
+        <section class="panel filtros" aria-labelledby="titulo-filtros">
+          <h2 id="titulo-filtros">Buscar y filtrar</h2>
+          <div class="filtros-grid">
+            <label class="field">
+              <span>Buscar</span>
+              <input
+                id="buscar"
+                type="text"
+                placeholder="Nombre del producto"
+                autocomplete="off"
+              />
+            </label>
+            <label class="field">
+              <span>Categoría</span>
+              <select id="categoria">
+                <option value="">Todas</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Ordenar</span>
+              <select id="orden">
+                <option value="precio-asc">Precio: menor a mayor</option>
+                <option value="precio-desc">Precio: mayor a menor</option>
+                <option value="nombre-asc">Nombre: A → Z</option>
+                <option value="nombre-desc">Nombre: Z → A</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <section class="panel agregar" aria-labelledby="titulo-agregar">
+          <h2 id="titulo-agregar">Agregar producto</h2>
+          <form id="form-agregar" class="form">
+            <label class="field">
+              <span>Nombre</span>
+              <input
+                id="nuevo-nombre"
+                type="text"
+                placeholder="Ej: Lampara de mesa"
+                required
+              />
+            </label>
+            <label class="field">
+              <span>Categoría</span>
+              <input
+                id="nuevo-categoria"
+                type="text"
+                placeholder="Ej: Hogar"
+                required
+              />
+            </label>
+            <label class="field">
+              <span>Precio (ARS)</span>
+              <input
+                id="nuevo-precio"
+                type="number"
+                step="0.01"
+                min="0"
+                placeholder="Ej: 19999"
+                required
+              />
+            </label>
+            <button type="submit" class="btn primary">Agregar</button>
+            <p
+              id="mensaje-form"
+              class="mensaje"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </section>
+
+        <section class="panel productos" aria-labelledby="titulo-productos">
+          <div class="titulo-flex">
+            <h2 id="titulo-productos">Productos</h2>
+            <button
+              id="reiniciar-datos"
+              class="btn ghost"
+              title="Reinicia productos y carrito a valores por defecto"
+            >
+              Reiniciar datos
+            </button>
+          </div>
+          <div id="productos-grid" class="grid"></div>
+          <p
+            id="estado-productos"
+            class="estado"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </section>
+      </section>
+
+      <aside class="sidebar panel" aria-labelledby="titulo-carrito">
+        <h2 id="titulo-carrito">Carrito</h2>
+        <div id="carrito-items" class="carrito-items"></div>
+        <div class="carrito-footer">
+          <div class="totales">
+            <span>Total items:</span>
+            <strong id="total-items">0</strong>
+          </div>
+          <div class="totales">
+            <span>Total ARS:</span>
+            <strong id="total-precio">$ 0,00</strong>
+          </div>
+          <div class="acciones">
+            <button id="vaciar-carrito" class="btn danger">
+              Vaciar carrito
+            </button>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <small>Entregable 2 - Federico Ostan Bazan</small>
+      </div>
+    </footer>
+
+    <script src="./js/app.js" defer></script>
+  </body>
+</html>

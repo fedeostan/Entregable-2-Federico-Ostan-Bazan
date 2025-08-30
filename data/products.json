@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Auriculares Bluetooth",
+    "categoria": "Tecnología",
+    "precio": 35999
+  },
+  {
+    "id": 2,
+    "nombre": "Lámpara de mesa",
+    "categoria": "Hogar",
+    "precio": 19999
+  },
+  {
+    "id": 3,
+    "nombre": "Remera básica",
+    "categoria": "Indumentaria",
+    "precio": 8999
+  },
+  {
+    "id": 4,
+    "nombre": "Botella térmica",
+    "categoria": "Hogar",
+    "precio": 12999
+  },
+  {
+    "id": 5,
+    "nombre": "Mouse inalámbrico",
+    "categoria": "Tecnología",
+    "precio": 14999
+  },
+  {
+    "id": 6,
+    "nombre": "Libro: Clean Code",
+    "categoria": "Libros",
+    "precio": 25999
+  }
+]
